@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there! 👋 I'm Alejandro López
 
-<!--
-**alopezberm/alopezberm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Energy Engineer focused on **Digital Energy Systems**. My expertise lies at the intersection of power system stability, energy economics, and mathematical optimization—bridging the gap between how advanced assets operate technically and how they monetize in the market.
 
-Here are some ideas to get you started:
+### 🔭 Current Focus & Projects:
+- **Electricity Markets & Energy Trading:** Modeling market dynamics, algorithmic trading strategies, and revenue stacking optimization for energy assets.
+- **Grid Stability & Advanced Control:** Analyzing power system dynamics, auxiliary services, and inverter-based resources (**Grid-Forming** & Grid-Following technologies).
+- **PV & BESS Integration:** Developing data-driven models and automation tools for utility-scale solar and Battery Energy Storage Systems.
+- **Mathematical Optimization:** Using Python (PuLP, Pandas) to simulate and solve complex energy hub and smart grid challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Expertise:
+- Power System Economics & Markets | Grid Dynamics & Stability | Technical Sales Automation | Data Analysis
+
+### 🤝 Connect with me:
+- [💼 LinkedIn](www.linkedin.com/in/alejandrolopezbermejo)
