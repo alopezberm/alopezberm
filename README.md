@@ -12,4 +12,4 @@ I am an Energy Engineer focused on **Digital Energy Systems**. My expertise lies
 - Power System Economics & Markets | Grid Dynamics & Stability | Technical Sales Automation | Data Analysis
 
 ### 🤝 Connect with me:
-- [💼 LinkedIn](www.linkedin.com/in/alejandrolopezbermejo)
+- [💼 LinkedIn](https://www.linkedin.com/in/alejandrolopezbermejo)
